@@ -405,7 +405,7 @@
           <label class="lf-check"><input type="checkbox" id="lf-consent" name="consent" required><span>Согласен(на) на обработку персональных данных для связи по заявке</span></label>
           <div class="lf-err" id="lf-err" role="alert" aria-live="polite"></div>
           <button type="submit" class="btn btn-purple lf-btn" id="lf-btn">Отправить заявку</button>
-          <div class="lf-ok" id="lf-ok" role="status"><span>Спасибо! Менеджер свяжется с вами в течение 15 минут</span><a id="lf-wa" href="https://wa.me/77768808071" target="_blank" rel="noopener">Если WhatsApp не открылся, нажмите здесь, чтобы отправить заявку</a></div>
+          <div class="lf-ok" id="lf-ok" role="status"><span>Спасибо! Ответим вам в WhatsApp</span><a id="lf-wa" href="https://wa.me/77768808071" target="_blank" rel="noopener">Если WhatsApp не открылся, нажмите здесь, чтобы отправить заявку</a></div>
         </form>
       </div>
     </div>
@@ -519,6 +519,7 @@
       form.querySelectorAll(".bad").forEach(function (x) { x.classList.remove("bad"); });
 
       var lang = document.documentElement.lang || "ru";
+      try { ym(98136996,'reachGoal','lead_form'); } catch(x) {} try { gtag('event','generate_lead',{form:'ordoten'}); } catch(x) {}
       var payload = { name: name, phone: phone, city: city, family: true, source: "ordoten", page: location.href, lang: lang };
       var msg = "Заявка на лицензию ORDOTEN\nИмя: " + name + "\nТелефон: " + phone + "\nГород: " + city +
                 "\nСемейная пара с детьми: да\nСтраница: " + location.href;
